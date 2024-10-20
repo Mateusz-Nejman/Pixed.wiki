@@ -3,7 +3,8 @@
 - Visual Studio with Avalonia extension will be helpful
 - Pixed.Common.dll from source or application folder
 ## File structures
-### Extension definition [Open source file](https://github.com/Mateusz-Nejman/Pixed/blob/master/Pixed.SimpleExtension/SimpleExtensionDefinition.cs)
+### Extension definition
+[Open source file](https://github.com/Mateusz-Nejman/Pixed/blob/master/Pixed.SimpleExtension/SimpleExtensionDefinition.cs)
 At this moment, menu items can be registered only to pre-defined base menu items. In library with extension, should be class that extends `ExtensionDefinition` class. Without that, library will be not loaded. For your purposes, I created two methods for extending functionalities (later maybe will be more methods): `RegisterMenuItems` and `RegisterTools`. For registering tools, use RegisterTool, which register tool to dependency injection collection and put tool to `Tool Section`.
 ```cs
 using Microsoft.Extensions.DependencyInjection;
@@ -24,7 +25,8 @@ public class SimpleExtensionDefinition : ExtensionDefinition
 }
 ```
 
-### Simple Tool [Open source file](https://github.com/Mateusz-Nejman/Pixed/blob/master/Pixed.SimpleExtension/SimpleTool.cs)
+### Simple Tool
+[Open source file](https://github.com/Mateusz-Nejman/Pixed/blob/master/Pixed.SimpleExtension/SimpleTool.cs)
 All tools in Pixed must extend [BaseTool](https://github.com/Mateusz-Nejman/Pixed/blob/master/Pixed.Common/Tools/BaseTool.cs) abstract class. `BaseTool` use constructor for load classes from dependency injection system. All informations about projects are stored in [ApplicationData](https://github.com/Mateusz-Nejman/Pixed/blob/master/Pixed.Common/Models/ApplicationData.cs) class.
 ```cs
 using Pixed.Common;
