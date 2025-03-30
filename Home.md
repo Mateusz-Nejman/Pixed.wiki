@@ -1,8 +1,8 @@
 Welcome to the **Pixed** wiki!
 
 ## User help:
-- [Tools](Help:-Tools)
-- [Palettes](Help:-Palettes)
-- [Project settings](Help:-Project-settings)
+- [Tools](wiki/Help:-Tools)
+- [Palettes](wiki/Help:-Palettes)
+- [Project settings](wiki/Help:-Project-settings)
 
 ## Dev help:
