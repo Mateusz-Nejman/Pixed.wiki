@@ -6,3 +6,4 @@ Welcome to the **Pixed** wiki!
 - [Project settings](wiki/Help:-Project-settings)
 
 ## Dev help:
+- [Pixed model](wiki/Dev:-Pixed-project)
