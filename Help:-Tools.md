@@ -31,6 +31,10 @@
 ### Move content
 <img alt="ic_fluent_hand_left_28_regular" src="https://github.com/user-attachments/assets/5e04d492-ac8f-4a96-aa01-062a32a164ed" width="48" height="48">
 
+**options**:
+- [x] Apply to all layers
+- [x] Apply to all frames
+- [x] Wrap canvas borders
 ### Lighten
 <img alt="ic_fluent_add_subtract_circle_48_regular" src="https://github.com/user-attachments/assets/a069e1aa-19ea-4ac7-92c9-31ede7998889" width="48" height="48">
 
