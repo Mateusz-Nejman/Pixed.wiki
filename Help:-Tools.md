@@ -3,13 +3,13 @@
 <img alt="ic_fluent_pen_48_regular" src="https://github.com/user-attachments/assets/87f64d1c-c940-4142-a9d4-73229b235113" width="48" height="48">
 
 **Options**:
-- Use vertical mirror
-- Use horizontal mirror
+- [x] Use vertical mirror
+- [x] Use horizontal mirror
 ### Fill colors
 <img alt="ic_fluent_paint_bucket_24_regular" src="https://github.com/user-attachments/assets/35cbb05d-b1cc-42fe-b79c-72bedcb8fad1" width="48" height="48">
 
 **Options**:
-- Replace color
+- [x] Replace color
 ### Eraser
 <img alt="ic_fluent_eraser_24_regular" src="https://github.com/user-attachments/assets/9886694b-093b-482d-9502-3bdccd09c156" width="48" height="48">
 
@@ -17,17 +17,17 @@
 <img alt="ic_fluent_line_48_regular" src="https://github.com/user-attachments/assets/565cdd01-2ca7-4c33-a5f8-16d8b1716079" width="48" height="48">
 
 **Options**:
-- Draw straight line (0°, 45°, 90°, 135°, 180°, 225°, 270°, 315°" width="48" height="48">
+- [x] Draw straight line (0°, 45°, 90°, 135°, 180°, 225°, 270°, 315°" width="48" height="48">
 ### Rectangle
 <img alt="ic_fluent_square_48_regular" src="https://github.com/user-attachments/assets/afdf5e70-742c-410e-a13a-1bca52ee6a99" width="48" height="48">
 
 **Options**:
-- Draw square
+- [x] 1 to 1 ratio
 ### Circle
 <img alt="ic_fluent_circle_48_regular" src="https://github.com/user-attachments/assets/e28653a6-1e11-4d46-b43f-551cbecb1410" width="48" height="48">
 
 **Options**:
-- Draw circle
+- [x] 1 to 1 ratio
 ### Move content
 <img alt="ic_fluent_hand_left_28_regular" src="https://github.com/user-attachments/assets/5e04d492-ac8f-4a96-aa01-062a32a164ed" width="48" height="48">
 
