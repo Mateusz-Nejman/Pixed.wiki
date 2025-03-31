@@ -1,6 +1,10 @@
+# Structure
+![PixedModel](https://github.com/user-attachments/assets/f47ba95b-0076-4847-9c6f-4e587e4e1b7d)
+
+# Serialization
 PixedModel data is compressed using LZMA algorithm. For informations about LZMA: see [https://www.7-zip.org/7z.html](https://www.7-zip.org/7z.html)
 
-# PixedModel
+## PixedModel
 
 | Range | Name | Type | Size |
 |-------|------|------|------|
@@ -8,14 +12,14 @@ PixedModel data is compressed using LZMA algorithm. For informations about LZMA:
 | 4 - 7 | Frames count | **int** | 4 bytes |
 | 8 - n | Frames data | **frames** | x |
 
-# Frame
+## Frame
 | Range | Name | Type | Size |
 |-------|------|------|------|
 | 0 -> 3 | Current layer Index | **int** | 4 bytes |
 | 4 -> 7 | Layers count | **int** | 4 bytes |
 | 8 -> n | Layers data | **layers** | x |
 
-# Layer
+## Layer
 | Range | Name | Type | Size |
 |-------|------|------|------|
 | 0 -> 7 | Opacity | **double** | 8 bytes |
