@@ -8,3 +8,4 @@ Welcome to the **Pixed** wiki!
 
 ## Dev help:
 - [Pixed model](wiki/Dev:-Pixed-project)
+- [Create extension](wiki/Dev:-Create-extension)
