@@ -57,10 +57,55 @@ public class SimpleTool(ApplicationData applicationData) : BaseTool(applicationD
 }
 ```
 
-- **BaseTool**: Base class for all of tools in Pixed
-- **ImagePath**: Path in resources to tool image (supported SVG and PNG format)
-- **ApplyTool**: Method executed when user click on image
+### Available methods to override
+- `ApplyTool`: Action for mouse click
+- `MoveTool`: Action for mouse move
+- `ReleaseTool`: Action for mouse release
+- `Reset`: Action before changing from this tool to another
+- `Initialize`: Action after changing to this tool
+- `UpdateHighlightedPixel`: update mouse pixel on overlay
+- `GetToolColor`: Used by pen tools to determine what color should use
+- `GetToolProperties`: See below
 
+### Available properties to override
+- `ToolTipProperties`: See below
+- `AddToHistory`: Some tools, like colorpicker or selection don't need to be added to history list
+- `ShiftHandle`: Is tool use shift modifier? See below
+- `ControlHandle`: Is tool use ctrl modifier? See below
+- `AltHandle`: Is tool use alt modifier? See below
+- `SingleHighlightedPixel`: Is tool respecting tool size for overlay?
+
+## Tool properties
+Tools can use modifiers to do things in different way. For example: Pen tool use ctrl for drawing with vertical reflection, alt for horizontal reflection and shift for both of them. For touch screen purposes, there is also posibility to "emulate" this keyboard modifiers by tool properties.
+### Defining properties
+```cs
+private const string PROP_VERTICAL = "Use vertical mirror";
+private const string PROP_HORIZONTAL = "Use horizontal mirror";
+private const string PROP_BOTH = "Use both vertical and horizontal mirror";
+
+public override List<ToolProperty> GetToolProperties()
+{
+    return [
+        new ToolProperty(PROP_VERTICAL),
+        new ToolProperty(PROP_HORIZONTAL),
+        new ToolProperty(PROP_BOTH)
+    ];
+}
+```
+All of property have only name to pass in constructor, which is used also as id. 
+### Tooltip
+```cs
+public override ToolTooltipProperties? ToolTipProperties => new ToolTooltipProperties("Pen tool", "Ctrl", PROP_VERTICAL, "Alt", PROP_HORIZONTAL, "Shift", PROP_BOTH);
+```
+### Using properties
+
+```cs
+bool shiftPressed = keyState.IsShift || GetProperty(PROP_BOTH);
+bool controlPressed = keyState.IsCtrl || GetProperty(PROP_VERTICAL) || shiftPressed;
+bool altPressed = keyState.IsAlt || GetProperty(PROP_HORIZONTAL) || shiftPressed;
+```
+
+For checking if property is checked or not, You need to use `GetProperty(string name)`.
 ## Adding icon to project
 In **Pixed.Application** project, resources are added by
 ```xml
