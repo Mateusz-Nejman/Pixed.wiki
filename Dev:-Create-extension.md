@@ -120,3 +120,6 @@ added to project file. All of images were added to Resources folder. With this s
 - **Pixed.SimpleExtension**: Extension assembly name
 - **Resources**: folder in project
 - **tux.png**: icon file (SVG and PNG format supported)
+
+## Using extension
+For using extension, copy dll file and dependencies (excluding Pixed dlls) to [Documents]\Pixed\Extensions
