@@ -65,7 +65,7 @@ public class SimpleTool(ApplicationData applicationData) : BaseTool(applicationD
 - `Initialize`: Action after changing to this tool
 - `UpdateHighlightedPixel`: update mouse pixel on overlay
 - `GetToolColor`: Used by pen tools to determine what color should use
-- `GetToolProperties`: See below
+- `GetToolProperties`: [See below](#defining-properties)
 
 ### Available properties to override
 - `ToolTipProperties`: See below
