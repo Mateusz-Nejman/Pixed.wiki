@@ -68,11 +68,8 @@ public class SimpleTool(ApplicationData applicationData) : BaseTool(applicationD
 - `GetToolProperties`: [See below](#defining-properties)
 
 ### Available properties to override
-- `ToolTipProperties`: See below
+- `ToolTipProperties`: [See below](#tooltip)
 - `AddToHistory`: Some tools, like colorpicker or selection don't need to be added to history list
-- `ShiftHandle`: Is tool use shift modifier? See below
-- `ControlHandle`: Is tool use ctrl modifier? See below
-- `AltHandle`: Is tool use alt modifier? See below
 - `SingleHighlightedPixel`: Is tool respecting tool size for overlay?
 
 ## Tool properties
